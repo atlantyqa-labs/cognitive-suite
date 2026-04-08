@@ -86,7 +86,7 @@ referencing==0.37.0
     # via
     #   jsonschema
     #   jsonschema-specifications
-requests==2.32.5
+requests==2.33.0
     # via
     #   -r frontend/requirements.in
     #   streamlit
@@ -110,7 +110,7 @@ textual==7.3.0
     # via -r frontend/requirements.in
 toml==0.10.2
     # via streamlit
-tornado==6.5.4
+tornado==6.5.5
     # via streamlit
 typing-extensions==4.15.0
     # via
