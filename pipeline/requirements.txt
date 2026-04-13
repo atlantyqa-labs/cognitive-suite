@@ -87,7 +87,7 @@ packaging==25.0
     #   thinc
     #   transformers
     #   weasel
-pillow==12.1.1
+pillow==12.2.0
     # via torchvision
 preshed==3.0.12
     # via
@@ -108,7 +108,7 @@ pyyaml==6.0.3
     #   transformers
 regex==2026.1.15
     # via transformers
-requests==2.32.5
+requests==2.33.0
     # via
     #   huggingface-hub
     #   spacy
@@ -162,7 +162,7 @@ tqdm==4.67.1
     #   sentence-transformers
     #   spacy
     #   transformers
-transformers==4.57.6
+transformers==5.0.0rc3
     # via
     #   -r pipeline/requirements.in
     #   sentence-transformers

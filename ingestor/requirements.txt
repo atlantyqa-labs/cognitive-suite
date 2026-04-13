@@ -41,7 +41,7 @@ numpy==2.2.6
     #   torchvision
 openai-whisper==20250625
     # via -r ingestor/requirements.in
-pillow==12.1.1
+pillow==12.2.0
     # via torchvision
 pymupdf==1.26.7
     # via -r ingestor/requirements.in
@@ -51,7 +51,7 @@ pyyaml==6.0.3
     # via -r ingestor/requirements.in
 regex==2026.1.15
     # via tiktoken
-requests==2.32.5
+requests==2.33.0
     # via tiktoken
 sympy==1.14.0
     # via torch
