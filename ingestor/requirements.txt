@@ -18,7 +18,7 @@ fsspec==2026.1.0
     # via torch
 future==1.0.0
     # via ffmpeg-python
-idna==3.11
+idna==3.15
     # via requests
 jinja2==3.1.6
     # via torch
@@ -41,7 +41,7 @@ numpy==2.2.6
     #   torchvision
 openai-whisper==20250625
     # via -r ingestor/requirements.in
-pillow==12.1.1
+pillow==12.2.0
     # via torchvision
 pymupdf==1.26.7
     # via -r ingestor/requirements.in
@@ -51,13 +51,13 @@ pyyaml==6.0.3
     # via -r ingestor/requirements.in
 regex==2026.1.15
     # via tiktoken
-requests==2.32.5
+requests==2.33.0
     # via tiktoken
 sympy==1.14.0
     # via torch
 tiktoken==0.12.0
     # via openai-whisper
-torch==2.9.0+cpu
+torch==2.12.0+cpu
     # via
     #   -r ingestor/requirements.in
     #   openai-whisper
@@ -73,5 +73,5 @@ triton==3.6.0
     # via openai-whisper
 typing-extensions==4.15.0
     # via torch
-urllib3==2.6.3
+urllib3==2.7.0
     # via requests
