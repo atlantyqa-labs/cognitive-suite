@@ -24,7 +24,7 @@ ghp-import==2.1.0
     # via mkdocs
 gitdb==4.0.12
     # via gitpython
-gitpython==3.1.46
+gitpython==3.1.58
     # via mkdocs-git-revision-date-localized-plugin
 htmlmin2==0.1.13
     # via mkdocs-minify-plugin
@@ -75,7 +75,7 @@ platformdirs==4.5.1
     # via mkdocs-get-deps
 pygments==2.19.2
     # via mkdocs-material
-pymdown-extensions==10.20
+pymdown-extensions==11.0.1
     # via
     #   -r requirements-docs.in
     #   mkdocs-material
