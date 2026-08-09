@@ -43,7 +43,7 @@ future==1.0.0
     # via ffmpeg-python
 gitdb==4.0.12
     # via gitpython
-gitpython==3.1.46
+gitpython==3.1.58
 hf-xet==1.2.0
     # via huggingface-hub
 huggingface-hub==0.36.0
@@ -94,7 +94,7 @@ openai-whisper==20250625
 packaging==25.0
 pandas==2.3.3
     #   -r requirements.in
-pillow==12.1.1
+pillow==12.3.0
 platformdirs==4.5.1
 preshed==3.0.12
 protobuf==6.33.5
